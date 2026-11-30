@@ -54,6 +54,7 @@
   "ocr-forge",
   "paint-forge",
   "palette-forge",
+  "passport-photo",
   "pattern-lab",
   "pdf-compress",
   "pdf-edit-forge",
@@ -71,11 +72,14 @@
   "slide-forge",
   "space-atlas",
   "strength-compass",
+  "surgery-atlas",
   "talk-forge",
   "text-compare",
   "theory-forge",
+  "typing-test",
   "utility-forge",
   "video-forge",
+  "weapons-atlas",
   "website-builder",
   "writing-forge"
  ]
